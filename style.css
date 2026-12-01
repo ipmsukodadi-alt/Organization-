@@ -1,5 +1,5 @@
 /* PC IPM Sukodadi - style.css */
-:root{--bg:#fff;--cd:#fff;--ink:#0e3b12;--mu:#486a45;--g:#5db30a;--gd:#12631a;--y:#f5c400;--sh:#0e3b12;--dp:'Bebas Neue',Impact,'Arial Narrow',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#fff;--cd:#fff;--ink:#0e3b12;--mu:#7a4a4a;--r:#e53935;--ri:#b71c1c;--y:#f5c400;--sh:#4a0e0e;--dp:'Bebas Neue',Impact,'Arial Narrow',sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,::before,::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
 body{margin:0;background:#fff;color:var(--ink);font:500 16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:hidden}
